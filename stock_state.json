@@ -603,6 +603,10 @@
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/savoy/a-2750"
   },
+  "a-2807": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/zonix/a-2807"
+  },
   "a-2870": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/potkuri/a-2870"
@@ -4720,7 +4724,7 @@
     "url": "https://www.creoven.de/deckenventilator/cyrus/a-1353203879"
   },
   "721806910": {
-    "status": "OUT_OF_STOCK",
+    "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/ersatzteile/ersatzglaeser/ersatzglas-westinghouse-deckenventilator-halley-7218040/a-1353203899"
   },
   "a-1353203910": {
