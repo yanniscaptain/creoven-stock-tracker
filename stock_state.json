@@ -603,10 +603,6 @@
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/savoy/a-2750"
   },
-  "a-2807": {
-    "status": "IN_STOCK",
-    "url": "https://www.creoven.de/deckenventilator/zonix/a-2807"
-  },
   "a-2870": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/potkuri/a-2870"
@@ -3832,7 +3828,7 @@
     "url": "https://www.creoven.de/deckenventilator/1353201578/a-1353201578"
   },
   "33929": {
-    "status": "OUT_OF_STOCK",
+    "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/rcfaro/a-1353201579"
   },
   "a-1353201581": {
