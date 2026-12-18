@@ -159,10 +159,6 @@
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/wicker/a-1400"
   },
-  "a-1409": {
-    "status": "IN_STOCK",
-    "url": "https://www.creoven.de/deckenventilator/carera/a-1409"
-  },
   "a-1415": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/flight/a-1415"
@@ -350,10 +346,6 @@
   "a-2116": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/lk4/a-2116"
-  },
-  "a-2121": {
-    "status": "IN_STOCK",
-    "url": "https://www.creoven.de/deckenventilator/lk6/a-2121"
   },
   "a-2129": {
     "status": "IN_STOCK",
@@ -1326,6 +1318,10 @@
   "a-50935": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/kennicott/a-50935"
+  },
+  "a-50936": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/kennicott/a-50936"
   },
   "a-50937": {
     "status": "IN_STOCK",
@@ -6083,10 +6079,6 @@
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/dynamix/a-1353207854"
   },
-  "a-1353207855": {
-    "status": "IN_STOCK",
-    "url": "https://www.creoven.de/deckenventilator/dynamix/a-1353207855"
-  },
   "a-1353207883": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/hey/a-1353207883"
@@ -6803,8 +6795,28 @@
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/builderelite/a-1353208902"
   },
+  "a-1353208909": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/rudder/a-1353208909"
+  },
   "a-1353208930": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/universal/a-1353208930"
+  },
+  "a-1353208937": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/en5z/a-1353208937"
+  },
+  "a-1353208939": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/en5z/a-1353208939"
+  },
+  "a-1353208941": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/en5z/a-1353208941"
+  },
+  "a-1353208942": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/en5z/a-1353208942"
   }
 }
