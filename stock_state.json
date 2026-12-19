@@ -3776,7 +3776,7 @@
     "url": "https://www.creoven.de/deckenventilator/waveform/a-1353201567"
   },
   "78935": {
-    "status": "OUT_OF_STOCK",
+    "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/waveform/a-1353201568"
   },
   "a-1353201569": {
@@ -6059,26 +6059,6 @@
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/genuino/a-1353207830"
   },
-  "a-1353207850": {
-    "status": "IN_STOCK",
-    "url": "https://www.creoven.de/deckenventilator/dynamix/a-1353207850"
-  },
-  "a-1353207851": {
-    "status": "IN_STOCK",
-    "url": "https://www.creoven.de/deckenventilator/dynamix/a-1353207851"
-  },
-  "a-1353207852": {
-    "status": "IN_STOCK",
-    "url": "https://www.creoven.de/deckenventilator/dynamix/a-1353207852"
-  },
-  "a-1353207853": {
-    "status": "IN_STOCK",
-    "url": "https://www.creoven.de/deckenventilator/dynamix/a-1353207853"
-  },
-  "a-1353207854": {
-    "status": "IN_STOCK",
-    "url": "https://www.creoven.de/deckenventilator/dynamix/a-1353207854"
-  },
   "a-1353207883": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/hey/a-1353207883"
@@ -6806,6 +6786,10 @@
   "a-1353208937": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/en5z/a-1353208937"
+  },
+  "a-1353208938": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/en5z/a-1353208938"
   },
   "a-1353208939": {
     "status": "IN_STOCK",
