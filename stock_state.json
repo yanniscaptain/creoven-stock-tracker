@@ -1099,6 +1099,14 @@
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/cruiser/a-34290"
   },
+  "a-34291": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/cruiser/a-34291"
+  },
+  "a-34292": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/cruiser/a-34292"
+  },
   "a-34293": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/cruiser/a-34293"
@@ -1106,6 +1114,10 @@
   "a-34295": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/rudder/a-34295"
+  },
+  "a-34296": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/rudder/a-34296"
   },
   "a-34297": {
     "status": "IN_STOCK",
@@ -3531,7 +3543,7 @@
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/fantasia/a-5509521"
   },
-  "a-7119642": {
+  "71-1964-N3-N3": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/zubehoer/verlaengerungsstangen/kit-rodas/a-7119642"
   },
@@ -3558,6 +3570,10 @@
   "a-21029549": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/fijian/a-21029549"
+  },
+  "a-21065449": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/bali/a-21065449"
   },
   "a-21065549": {
     "status": "IN_STOCK",
@@ -5743,10 +5759,6 @@
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/amelia/a-1353207160"
   },
-  "a-1353207161": {
-    "status": "IN_STOCK",
-    "url": "https://www.creoven.de/deckenventilator/amelia/a-1353207161"
-  },
   "a-1353207162": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/amelia/a-1353207162"
@@ -6446,6 +6458,14 @@
   "a-1353208721": {
     "status": "IN_STOCK",
     "url": "https://www.creoven.de/deckenventilator/delores/a-1353208721"
+  },
+  "a-1353208722": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/delores/a-1353208722"
+  },
+  "a-1353208723": {
+    "status": "IN_STOCK",
+    "url": "https://www.creoven.de/deckenventilator/delores/a-1353208723"
   },
   "a-1353208724": {
     "status": "IN_STOCK",
